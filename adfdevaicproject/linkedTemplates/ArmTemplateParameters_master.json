@@ -5,6 +5,48 @@
 		"factoryName": {
 			"value": "adfdevaicproject"
 		},
+		"DS_SQLTable_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_ONPrem_SQLServer_DW_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TBLLKUP_password": {
+			"value": ""
+		},
+		"DS_SQLTable_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevaicproject.dfs.core.windows.net/"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-UMH8AAF\\SQLEXPRESS01"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_ONPrem_SQLServer_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-UMH8AAF\\SQLEXPRESS01"
+		},
+		"LS_ONPrem_SQLServer_DW_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_ONPrem_SQLServer_DW_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
+			"value": "DESKTOP-UMH8AAF\\SQLEXPRESS01"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName": {
+			"value": "sa"
+		},
 		"containerUri": {
 			"value": ""
 		},
