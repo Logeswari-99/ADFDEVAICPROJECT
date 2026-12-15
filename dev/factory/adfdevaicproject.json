@@ -1,0 +1,16 @@
+{
+	"name": "adfdevaicproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "171f9cd4-074b-4798-b2da-21392ca5cc59",
+		"tenantId": "2b8c6bfa-6e16-4220-af2d-836a05bf91fb"
+	}
+}

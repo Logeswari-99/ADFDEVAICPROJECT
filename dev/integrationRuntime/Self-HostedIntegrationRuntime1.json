@@ -1,0 +1,6 @@
+{
+	"name": "Self-HostedIntegrationRuntime1",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
