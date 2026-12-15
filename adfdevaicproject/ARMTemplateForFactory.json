@@ -292,7 +292,7 @@
 									},
 									"type": "String"
 								},
-								"WatermarkCoulmn": {
+								"WatermarkColumn": {
 									"value": {
 										"value": "@pipeline().parameters.WatermarkColumn",
 										"type": "Expression"
